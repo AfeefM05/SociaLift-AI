@@ -7,6 +7,7 @@
 ## 📋 Table of Contents
 
 - [Overview](#overview)
+- [Demo](#demo)
 - [Features](#features)
 - [Project Structure](#project-structure)
 - [How It Works](#how-it-works)
@@ -30,6 +31,26 @@ The pipeline takes a raw audio recording (`.wav`) and returns:
 - **Fluency analysis** (fillers, stutters)
 - **Final composite score**
 - **Personalized coaching feedback** via Google Gemini 1.5 Flash
+
+---
+
+## 🎬 Demo
+
+### 🖥️ Application UI
+
+The SociaLift Audio Analyzer features a clean, coach-centric interface that guides users through their speech recording, analysis, and feedback loop.
+
+| UI Frame 1 | UI Frame 2 | UI Frame 3 |
+|:----------:|:----------:|:----------:|
+| ![UI Frame 1](docs/UI_frame_1.png) | ![UI Frame 2](docs/UI_frame_2.png) | ![UI Frame 3](docs/UI_frame_3.png) |
+
+---
+
+### 🥽 Meta Quest 3 — VR Integration Demo
+
+The system running live alongside a Meta Quest 3 VR session. The API receives audio streamed from the headset, processes it through the full pipeline, and returns real-time coaching feedback rendered in-headset.
+
+![Meta Quest 3 VR Demo](docs/Demo_VR.jpeg)
 
 ---
 
@@ -295,6 +316,14 @@ The dataset covers 5 degradation levels across all speakers:
 Input: converted_stutter2.wav
 Predicted speech quality score: 82.53 / 100
 ```
+
+---
+
+### 🖥️ Sample Real-Time Output
+
+The screenshot below shows the model in action — a real-time terminal log from a live session with the Meta Quest 3, including Whisper transcription, ML scoring, fluency analysis, and Gemini-generated coaching feedback:
+
+![Sample Real-Time Output Log](docs/Sample_output.jpeg)
 
 ---
 
