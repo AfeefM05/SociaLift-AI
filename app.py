@@ -3,6 +3,10 @@ import os
 import tempfile
 import joblib
 import numpy as np
+import dotenv
+
+#Load environment variables from .env
+dotenv.load_dotenv()
 
 # Import your pipeline
 from main import run_pipeline
