@@ -1,4 +1,15 @@
 Flask
 whisper @ git+https://github.com/openai/whisper.git
 rapidfuzz
-ollama
+librosa
+scikit-learn
+numpy
+pandas
+xgboost
+lightgbm
+joblib
+google-generativeai
+requests
+soundfile
+pydub
+python-dotenv
