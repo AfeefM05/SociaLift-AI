@@ -2,8 +2,3 @@ __pycache__
 audios/
 augmented_audios/
 .env
-converted_stutter2.wav
-good-1.mp3
-stutter.mp3
-stutter2.wav
-test.wav
